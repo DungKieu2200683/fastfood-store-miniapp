@@ -1,0 +1,7 @@
+{
+  "app": { "title": "FastFood", "textColor": "black", "statusBar": "transparent", "actionBarHidden": true },
+  "listCSS": [],
+  "listSyncJS": [],
+  "listAsyncJS": [],
+  "pages": []
+}
